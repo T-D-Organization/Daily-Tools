@@ -126,7 +126,7 @@ Connect with the T-D-Organization community and follow DailyTools updates.
     <img alt="TikTok — @t_d_organization" src="https://img.shields.io/badge/TikTok-%40t__d__organization-000000?style=for-the-badge&logo=tiktok&logoColor=white">
   </a>
   <a href="https://www.facebook.com/t-d-organization">
-    <img alt="Facebook — T-D-Organization" src="https://img.shields.io/badge/Facebook-T-D-Organization-1877F2?style=for-the-badge&logo=facebook&logoColor=white">
+    <img alt="Facebook — T-D-Organization" src="https://img.shields.io/badge/Facebook-T--D--Organization-1877F2?style=for-the-badge&logo=facebook&logoColor=white">
   </a>
   <a href="https://discord.gg/aku4XZBkR3">
     <img alt="Discord — Join our community" src="https://img.shields.io/badge/Discord-Join%20our%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white">
